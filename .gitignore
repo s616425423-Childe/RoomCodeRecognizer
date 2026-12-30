@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Temporary files
+*.log
+*.bak
+*.zip
+
+# Historical versions
+main[0-9]*.py

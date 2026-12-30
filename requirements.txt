@@ -1,0 +1,6 @@
+mss==10.2.0
+opencv-python
+numpy
+pyperclip==1.11.0
+rapidocr==3.9.2
+onnxruntime==1.27.0
